@@ -12,7 +12,7 @@ Every serious CloudOps operation needs a single pane of glass — one place wher
 
 It pulls live data from all four portfolio repositories, transforms and normalizes each data source, calculates component and ecosystem-wide health scores, and exports the results in three formats — including a structured Power BI dataset ready for executive-level visualization.
 
-This is where the entire portfolio converges. This is the view a CloudOps engineer, SRE, or NOC manager actually needs. 😤
+This is where the entire portfolio converges. This is the view a CloudOps engineer, SRE, or NOC manager actually needs.
 
 ---
 
@@ -104,7 +104,7 @@ Individual monitoring tools tell you what's wrong with one thing. A unified dash
 - A degraded uptime score means more when log error rates are climbing simultaneously
 - An executive doesn't need raw metrics — they need a health score and a trend
 
-`observability-dashboard` provides all three. 💪
+`observability-dashboard` provides all three. 
 
 ---
 
